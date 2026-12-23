@@ -15,7 +15,63 @@
     <img src="https://img.shields.io/badge/QR_Code-Generator-0A0A0A?style=flat-square" alt="QR Code" />
     <img src="https://img.shields.io/badge/Sync-BroadcastChannel-16A34A?style=flat-square" alt="BroadcastChannel" />
   </p>
+
+  <p>
+    <a href="https://pesanin-app.vercel.app/">
+      <img src="https://img.shields.io/badge/Live_Demo-pesanin--app.vercel.app-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo di Vercel" />
+    </a>
+  </p>
 </div>
+
+---
+
+## Live Demo
+
+Coba langsung aplikasi yang sudah di-deploy: **[https://pesanin-app.vercel.app/](https://pesanin-app.vercel.app/)**
+
+- Pemilih Jenis Usaha: [`/`](https://pesanin-app.vercel.app/)
+- Menu Pelanggan Cafe (Meja 07): [`/?venue=cafe&meja=07`](https://pesanin-app.vercel.app/?venue=cafe&meja=07)
+- Menu Pelanggan Coffee Shop: [`/?venue=coffee-shop&meja=02`](https://pesanin-app.vercel.app/?venue=coffee-shop&meja=02)
+- Menu Pelanggan Restoran: [`/?venue=restoran&meja=04`](https://pesanin-app.vercel.app/?venue=restoran&meja=04)
+- Portal Staf Cafe: [`/?venue=cafe&role=admin`](https://pesanin-app.vercel.app/?venue=cafe&role=admin)
+
+---
+
+## Tangkapan Layar Proyek
+
+Seluruh tangkapan layar di bawah diambil langsung dari deployment produksi di [pesanin-app.vercel.app](https://pesanin-app.vercel.app/).
+
+### 1. Halaman Utama — Pemilih Jenis Usaha (Multi-Venue)
+
+![Halaman Pemilih Jenis Usaha Pesan.in](docs/screenshots/venue-selector.png)
+
+### 2. Tampilan Pelanggan — Desktop & Mobile
+
+| Desktop (2 Panel + Invoice Aktif) | Mobile (QR Table Order) |
+| :---: | :---: |
+| <img src="docs/screenshots/customer-cafe-desktop.png" alt="Menu Pelanggan Cafe Desktop" width="100%" /> | <img src="docs/screenshots/customer-cafe-mobile.png" alt="Menu Pelanggan Cafe Mobile" width="220" /> |
+
+### 3. Variasi Mode Usaha — Coffee Shop & Restoran
+
+| Coffee Shop — Kopi Senja | Restoran — Dapur Nusantara |
+| :---: | :---: |
+| ![Mode Coffee Shop Kopi Senja](docs/screenshots/venue-coffee-shop.png) | ![Mode Restoran Dapur Nusantara](docs/screenshots/venue-restoran.png) |
+
+### 4. Operasional Staf — Kasir, Dapur (KDS) & Layar Antrean TV
+
+| Portal Kasir (Verifikasi & Struk) | Layar Bar & Kitchen (KDS · FIFO & SLA) |
+| :---: | :---: |
+| ![Layar Kasir Pesan.in](docs/screenshots/staff-kasir.png) | ![Layar Bar & Kitchen KDS](docs/screenshots/staff-dapur-kds.png) |
+
+| Layar Antrean TV (Ruang Tunggu) | Gerbang Login Portal Staf |
+| :---: | :---: |
+| ![Layar Antrean TV](docs/screenshots/staff-layar-antrean.png) | ![Halaman Login Staf](docs/screenshots/staff-login.png) |
+
+### 5. Dashboard Admin & Generator QR Code Meja
+
+| Manajemen Menu & Stok | Meja, Work Corner & QR Code Siap Unduh |
+| :---: | :---: |
+| ![Dashboard Admin Menu dan Stok](docs/screenshots/staff-admin.png) | ![Generator QR Code Meja](docs/screenshots/staff-qr-meja.png) |
 
 ---
 
@@ -170,6 +226,8 @@ Buka browser di alamat yang ditampilkan oleh Vite (default: `http://localhost:51
 ## Struktur Direktori
 
 ```text
+├── docs/
+│   └── screenshots/                 # Tangkapan layar bukti proyek dari live demo
 ├── public/
 │   └── images/                      # Logo brand & foto menu produk
 ├── src/
